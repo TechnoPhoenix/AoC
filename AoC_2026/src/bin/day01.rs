@@ -46,7 +46,6 @@ fn partTwo(input: &str) -> u32 {
 		counter.remove(&min.0);
 	}
 	return result;
-
 }
 
 fn main() {
